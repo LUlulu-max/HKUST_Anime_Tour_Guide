@@ -1,0 +1,65 @@
+{
+  "avatar_name": "test",
+  "generation_mode": "ipadapter",
+  "input_images_count": 3,
+  "processed_images_count": 3,
+  "action_frames": {
+    "neutral": "backend/avatar_generation/avatars_output/test/04_action_frames/neutral.png",
+    "wave": "backend/avatar_generation/avatars_output/test/04_action_frames/wave.png",
+    "present": "backend/avatar_generation/avatars_output/test/04_action_frames/present.png",
+    "shake_head": "backend/avatar_generation/avatars_output/test/04_action_frames/shake_head.png",
+    "nod": "backend/avatar_generation/avatars_output/test/04_action_frames/nod.png",
+    "shrug": "backend/avatar_generation/avatars_output/test/04_action_frames/shrug.png"
+  },
+  "action_configs": {
+    "neutral": {
+      "description": "站立，双手下垂",
+      "intent": null,
+      "tone": null,
+      "facial_expression": null,
+      "gesture": "neutral"
+    },
+    "wave": {
+      "description": "左手举起挥手",
+      "intent": null,
+      "tone": null,
+      "facial_expression": null,
+      "gesture": "wave"
+    },
+    "present": {
+      "description": "右手做介绍手势",
+      "intent": null,
+      "tone": null,
+      "facial_expression": null,
+      "gesture": "present"
+    },
+    "shake_head": {
+      "description": "双手在胸前交叉",
+      "intent": null,
+      "tone": null,
+      "facial_expression": null,
+      "gesture": "shake_head"
+    },
+    "nod": {
+      "description": "点头",
+      "intent": null,
+      "tone": null,
+      "facial_expression": null,
+      "gesture": "nod"
+    },
+    "shrug": {
+      "description": "耸肩",
+      "intent": null,
+      "tone": null,
+      "facial_expression": null,
+      "gesture": "shrug"
+    }
+  },
+  "directories": {
+    "processed": "backend/avatar_generation/avatars_output/test/01_processed",
+    "baseline": "backend/avatar_generation/avatars_output/test/02_baseline",
+    "poses": "backend/avatar_generation/avatars_output/test/03_poses",
+    "action_frames": "backend/avatar_generation/avatars_output/test/04_action_frames"
+  },
+  "created_at": "2025-12-08 01:04:46"
+}

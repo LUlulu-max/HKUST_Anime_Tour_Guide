@@ -1,0 +1,79 @@
+{
+  "avatar_name": "action_frames",
+  "reference_images": [
+    "backend/avatar_generation/avatars_output/test/01_processed/processed_000.png",
+    "backend/avatar_generation/avatars_output/test/01_processed/processed_001.png",
+    "backend/avatar_generation/avatars_output/test/01_processed/processed_002.png"
+  ],
+  "reference_images_count": 3,
+  "action_configs": {
+    "neutral": {
+      "description": "站立，双手下垂，自然表情",
+      "intent": null,
+      "tone": "neutral",
+      "facial_expression": "neutral",
+      "gesture": "neutral",
+      "pose_keypoints": "standing_arms_down"
+    },
+    "wave": {
+      "description": "左手举起挥手",
+      "intent": "greeting",
+      "tone": "cheerful",
+      "facial_expression": "smile",
+      "gesture": "wave",
+      "pose_keypoints": "left_hand_raised_waving"
+    },
+    "present": {
+      "description": "右手做介绍手势",
+      "intent": "introduce",
+      "tone": "informative",
+      "facial_expression": "neutral",
+      "gesture": "present",
+      "pose_keypoints": "right_hand_extended_presenting"
+    },
+    "shake_head": {
+      "description": "双手在胸前交叉表示否定，摇头",
+      "intent": "reminder",
+      "tone": "serious",
+      "facial_expression": "serious",
+      "gesture": "shake_head",
+      "pose_keypoints": "arms_crossed_chest"
+    },
+    "nod": {
+      "description": "点头",
+      "intent": "encouragement",
+      "tone": "encouraging",
+      "facial_expression": "smile",
+      "gesture": "nod",
+      "pose_keypoints": "nodding_pose"
+    },
+    "shrug": {
+      "description": "耸肩",
+      "intent": "uncertain",
+      "tone": "neutral",
+      "facial_expression": "think",
+      "gesture": "shrug",
+      "pose_keypoints": "shoulders_raised_shrugging"
+    }
+  },
+  "action_frames": {
+    "neutral": "backend/avatar_generation/avatars_output/test/action_frames/action_frames/neutral.png",
+    "wave": "backend/avatar_generation/avatars_output/test/action_frames/action_frames/wave.png",
+    "present": "backend/avatar_generation/avatars_output/test/action_frames/action_frames/present.png",
+    "shake_head": "backend/avatar_generation/avatars_output/test/action_frames/action_frames/shake_head.png",
+    "nod": "backend/avatar_generation/avatars_output/test/action_frames/action_frames/nod.png",
+    "shrug": "backend/avatar_generation/avatars_output/test/action_frames/action_frames/shrug.png"
+  },
+  "model_config": {
+    "base_model": "v1-5-pruned.safetensors",
+    "ipadapter_model": "ip-adapter-plus_sd15.bin",
+    "controlnet_model": "control_v11p_sd15_openpose.pth",
+    "width": 768,
+    "height": 1024,
+    "steps": 25,
+    "cfg_scale": 7.0,
+    "use_controlnet": true
+  },
+  "seed": 42,
+  "created_at": "2025-12-07 21:54:05"
+}

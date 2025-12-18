@@ -1,0 +1,170 @@
+{
+  "avatar_name": "onetest",
+  "generation_mode": "ipadapter",
+  "input_image": "backend/avatar_generation/photos/1.PNG",
+  "processed_image": "backend/avatar_generation/avatars_output/onetest/01_processed/processed_000.png",
+  "action_frames": {
+    "neutral": "backend/avatar_generation/avatars_output/onetest/03_action_frames/neutral.png",
+    "wave": "backend/avatar_generation/avatars_output/onetest/03_action_frames/wave.png",
+    "present": "backend/avatar_generation/avatars_output/onetest/03_action_frames/present.png",
+    "shake_head": "backend/avatar_generation/avatars_output/onetest/03_action_frames/shake_head.png",
+    "nod": "backend/avatar_generation/avatars_output/onetest/03_action_frames/nod.png",
+    "shrug": "backend/avatar_generation/avatars_output/onetest/03_action_frames/shrug.png"
+  },
+  "ratio_info": {
+    "keypoint_ratios": {
+      "nose_ratio": 0.292862799228766,
+      "neck_ratio": 0.38791280334249084,
+      "shoulder_ratio": 0.38791280334249084,
+      "elbow_ratio": 0.5081397646949405,
+      "wrist_ratio": 0.6000211051968865,
+      "hip_ratio": 0.6005020532852564,
+      "knee_ratio": 0.7647620120764652,
+      "ankle_ratio": 0.9258730039491758,
+      "foot_ratio": 0.9508730039491758
+    },
+    "detected_keypoints": [
+      [
+        756.1802978515625,
+        799.5154418945312
+      ],
+      [
+        796.6486206054688,
+        766.2214965820312
+      ],
+      [
+        728.0325927734375,
+        763.0907592773438
+      ],
+      [
+        858.9933471679688,
+        805.9464111328125
+      ],
+      [
+        690.743896484375,
+        799.5056762695312
+      ],
+      [
+        929.048095703125,
+        1058.3133544921875
+      ],
+      [
+        621.3672485351562,
+        1059.6905517578125
+      ],
+      [
+        1028.394287109375,
+        1383.3341064453125
+      ],
+      [
+        540.5894775390625,
+        1391.1090087890625
+      ],
+      [
+        1044.5137939453125,
+        1645.7705078125
+      ],
+      [
+        487.9052429199219,
+        1630.3448486328125
+      ],
+      [
+        864.3936767578125,
+        1641.4163818359375
+      ],
+      [
+        644.3102416992188,
+        1637.32470703125
+      ],
+      [
+        947.5610961914062,
+        2096.8349609375
+      ],
+      [
+        582.9222412109375,
+        2078.765869140625
+      ],
+      [
+        1002.3497924804688,
+        2535.990478515625
+      ],
+      [
+        542.771240234375,
+        2519.276123046875
+      ]
+    ],
+    "keypoint_confidences": [
+      0.9920822381973267,
+      0.9708261489868164,
+      0.9651183485984802,
+      0.8187608122825623,
+      0.7052489519119263,
+      0.9974274039268494,
+      0.9975379705429077,
+      0.9912464022636414,
+      0.9915552735328674,
+      0.9835002422332764,
+      0.9837781190872192,
+      0.9996281862258911,
+      0.9996401071548462,
+      0.9987871050834656,
+      0.9989006519317627,
+      0.9830324649810791,
+      0.9846414923667908
+    ],
+    "image_shape": [
+      2730,
+      1536
+    ]
+  },
+  "action_configs": {
+    "neutral": {
+      "description": "站立，双手下垂",
+      "intent": null,
+      "tone": null,
+      "facial_expression": null,
+      "gesture": "neutral"
+    },
+    "wave": {
+      "description": "左手举起挥手",
+      "intent": null,
+      "tone": null,
+      "facial_expression": null,
+      "gesture": "wave"
+    },
+    "present": {
+      "description": "右手做介绍手势",
+      "intent": null,
+      "tone": null,
+      "facial_expression": null,
+      "gesture": "present"
+    },
+    "shake_head": {
+      "description": "双手在胸前交叉",
+      "intent": null,
+      "tone": null,
+      "facial_expression": null,
+      "gesture": "shake_head"
+    },
+    "nod": {
+      "description": "点头",
+      "intent": null,
+      "tone": null,
+      "facial_expression": null,
+      "gesture": "nod"
+    },
+    "shrug": {
+      "description": "耸肩",
+      "intent": null,
+      "tone": null,
+      "facial_expression": null,
+      "gesture": "shrug"
+    }
+  },
+  "directories": {
+    "processed": "backend/avatar_generation/avatars_output/onetest/01_processed",
+    "poses": "backend/avatar_generation/avatars_output/onetest/02_poses",
+    "action_frames": "backend/avatar_generation/avatars_output/onetest/03_action_frames"
+  },
+  "created_at": "2025-12-09 21:49:34"
+}

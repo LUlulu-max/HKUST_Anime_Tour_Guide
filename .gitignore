@@ -1,0 +1,128 @@
+# 排除所有文件，只包含AOVA和ComfyUI
+/*
+!/AOVA/
+!/ComfyUI/
+!.gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+env/
+venv/
+ENV/
+.venv
+conda_env/
+aova/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Models and large files (AOVA)
+AOVA/**/*.safetensors
+AOVA/**/*.ckpt
+AOVA/**/*.pth
+AOVA/**/*.bin
+AOVA/**/*.pt
+AOVA/models/**/*
+AOVA/checkpoints/
+
+# Models and large files (ComfyUI)
+ComfyUI/models/**/*.safetensors
+ComfyUI/models/**/*.ckpt
+ComfyUI/models/**/*.pt
+ComfyUI/models/**/*.pth
+ComfyUI/models/**/*.bin
+
+# AOVA内部需要忽略的文件
+AOVA/**/__pycache__/
+AOVA/**/*.pyc
+AOVA/**/*.pyo
+AOVA/**/*.pyd
+AOVA/.pytest_cache/
+AOVA/.mypy_cache/
+AOVA/.venv/
+AOVA/venv/
+AOVA/env/
+AOVA/node_modules/
+AOVA/.next/
+AOVA/.DS_Store
+AOVA/*.log
+AOVA/**/uploads/
+AOVA/**/avatars_output/**/temp_*/
+AOVA/**/avatars_output/**/*_keyframes/
+AOVA/**/outputs/
+AOVA/**/cache/
+AOVA/**/*.mp4
+AOVA/**/*.wav
+AOVA/**/*.mp3
+
+# ComfyUI内部需要忽略的文件
+ComfyUI/.venv/
+ComfyUI/venv/
+ComfyUI/env/
+ComfyUI/__pycache__/
+ComfyUI/**/__pycache__/
+ComfyUI/**/*.pyc
+ComfyUI/.DS_Store
+ComfyUI/*.log
+ComfyUI/output/
+ComfyUI/input/
+ComfyUI/temp/
+
+# Logs
+*.log
+logs/
+celery_logs/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Node.js (重要：排除所有node_modules)
+**/node_modules/
+npm-debug.log
+yarn-error.log
+.next/
+out/
+.turbo/
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Backup files
+*.bak
+*.backup
+backup/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# OS generated files
+Thumbs.db
